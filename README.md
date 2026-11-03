@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Hi,%20I'm%20Marc&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" />
+</div>
 
 <p align="center">
   🔄 Interoperability & RPA Alternant <br>
