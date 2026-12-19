@@ -84,5 +84,5 @@ K3s/K3d clusters with Vagrant, Ingress routing and automated deployments through
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=tren-chvl&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=10" height="160" alt="GitHub streak" />
 <br />
-<sub><i>Building, breaking, and understanding systems — one project at a time.</i></sub>
+
 </div>
