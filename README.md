@@ -1,58 +1,88 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Hi,%20I'm%20Marc&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:0f2a4a,70:123a6d,100:3b1d5a&height=190&section=header&text=Marc&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Interoperability%20%26%20RPA%20%C2%B7%20Cybersecurity%20%26%20Systems&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Marc — Interoperability & RPA, Cybersecurity & Systems" />
+<br />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=620&lines=Student+at+42+Le+Havre;Work-study+in+Interoperability+%26+RPA;Low-level+programming+%C2%B7+Cybersecurity" alt="Student at 42 Le Havre — Work-study in Interoperability and RPA — Low-level programming and Cybersecurity" />
+<br />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,solidity,linux,git,vscode&theme=dark" alt="C, C++, Python, Java, JavaScript, Solidity, Linux, Git, VS Code" />
 </div>
+<br />
 
-<p align="center">
-  🔄 Interoperability & RPA Alternant <br>
-  🔐 Interested in Cybersecurity & System Programming <br>
-  🎓 Student at 42 Le Havre, low-level programming and Cybersecurity.
+<br />
+Featured Projects
+<br />
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><img src="https://api.iconify.design/mdi/skull.svg?color=%23ff4d6d" height="28" alt="Skull" /> <a href="https://github.com/tren-chvl/death">death</a></h3>
+<p><b>Educational ELF infector in C.</b><br />
+Binary analysis, anti-debugging and metamorphic code techniques, built to understand how ELF infection works from the inside.</p>
+<p>
+<img src="https://img.shields.io/badge/--050816?style=flat-square&logo=c&logoColor=ff4d6d" alt="C" />
+<img src="https://img.shields.io/badge/ELF-3b1d5a?style=flat-square" alt="ELF" />
+<img src="https://img.shields.io/badge/Anti--debug-ff4d6d?style=flat-square" alt="Anti-debug" />
 </p>
+</td>
+<td width="50%" valign="top">
+<h3><img src="https://api.iconify.design/mdi/weather-pouring.svg?color=%2300b4d8" height="28" alt="Rain" /> <a href="https://github.com/tren-chvl/rainfall">rainfall</a></h3>
+<p><b>Reverse engineering &amp; binary security.</b><br />
+Analysing Linux binaries level by level: assembly, memory, debugging and understanding what a program really does.</p>
+<p>
+<img src="https://img.shields.io/badge/--050816?style=flat-square&logo=c&logoColor=00E5FF" alt="C" />
+<img src="https://img.shields.io/badge/Reverse_Engineering-0f2a4a?style=flat-square" alt="Reverse Engineering" />
+<img src="https://img.shields.io/badge/--00b4d8?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><img src="https://api.iconify.design/mdi/eye.svg?color=%2300f5d4" height="28" alt="Eye" /> <a href="https://github.com/tren-chvl/ft_nmap">ft_nmap</a></h3>
+<p><b>Network port scanner in C.</b><br />
+Raw sockets and libpcap, 6 scan types (SYN, ACK, NULL, FIN, XMAS, UDP) and multithreading.</p>
+<p>
+<img src="https://img.shields.io/badge/--050816?style=flat-square&logo=c&logoColor=00f5d4" alt="C" />
+<img src="https://img.shields.io/badge/Raw_Sockets-123a6d?style=flat-square" alt="Raw Sockets" />
+<img src="https://img.shields.io/badge/libpcap-00c896?style=flat-square" alt="libpcap" />
+</p>
+</td>
+<td width="50%" valign="top">
+<h3><img src="https://api.iconify.design/mdi/cog.svg?color=%23f9844a" height="28" alt="Gear" /> <a href="https://github.com/tren-chvl/-taskmaster">taskmaster</a></h3>
+<p><b>Process supervisor in C++.</b><br />
+Launches and monitors programs, restarts them on failure, with an interactive shell and live configuration reload.</p>
+<p>
+<img src="https://img.shields.io/badge/--050816?style=flat-square&logo=cplusplus&logoColor=f9c74f" alt="C++" />
+<img src="https://img.shields.io/badge/Unix-3b1d5a?style=flat-square" alt="Unix" />
+<img src="https://img.shields.io/badge/Supervision-f9844a?style=flat-square" alt="Supervision" />
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><img src="https://api.iconify.design/mdi/shield-lock.svg?color=%23b388ff" height="28" alt="Shield lock" /> <a href="https://github.com/tren-chvl/SecureVault-Protocol">SecureVault-Protocol</a></h3>
+<p><b>Secure vault protocol in Solidity.</b><br />
+Smart-contract development with Foundry, structured with tests and an audit folder.</p>
+<p>
+<img src="https://img.shields.io/badge/--050816?style=flat-square&logo=solidity&logoColor=b388ff" alt="Solidity" />
+<img src="https://img.shields.io/badge/Foundry-3b1d5a?style=flat-square" alt="Foundry" />
+<img src="https://img.shields.io/badge/Smart_Contracts-7b2ff7?style=flat-square" alt="Smart Contracts" />
+</p>
+</td>
+<td width="50%" valign="top">
+<h3><img src="https://api.iconify.design/mdi/kubernetes.svg?color=%23326ce5" height="28" alt="Kubernetes" /> <a href="https://github.com/tren-chvl/Inception-of-things">Inception-of-things</a></h3>
+<p><b>Kubernetes &amp; GitOps infrastructure.</b><br />
+K3s/K3d clusters with Vagrant, Ingress routing and automated deployments through Argo CD.</p>
+<p>
+<img src="https://img.shields.io/badge/--050816?style=flat-square&logo=kubernetes&logoColor=00E5FF" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/--123a6d?style=flat-square&logo=k3s&logoColor=white" alt="K3s" />
+<img src="https://img.shields.io/badge/--ef7b4d?style=flat-square&logo=argo&logoColor=white" alt="Argo CD" />
+</p>
+</td>
+</tr>
+</table>
+<br />
 
----
+<br />
 <div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="clean coding setup" height="220"/>
-</div>
-
-
----
-<div align="center">
-  <!-- Tech Icons -->
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="60" alt="vscode logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" height="60" alt="solidity logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="60" alt="linux logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="60" alt="oracle logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="60" alt="cplusplus logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="60" alt="c logo" />
-</div>
-
----
-<div align="center">
-  <img src="https://github.com/tren-chvl/tren-chvl/blob/main/pacgam-game/index.svg" alt="Pac-Man contribution graph" />
-</div>
-
----
-
-<div align="center">
-  <!-- GitHub Streak -->
-  <img src="https://streak-stats.demolab.com?user=tren-chvl&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph" />
-</div>
-
----
-
-<div align="center">
-  <!-- Visitor Badge -->
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=tren-chvl.tren-chvl" />
+<img src="https://streak-stats.demolab.com?user=tren-chvl&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=10" height="160" alt="GitHub streak" />
+<br />
+<sub><i>Building, breaking, and understanding systems — one project at a time.</i></sub>
 </div>
