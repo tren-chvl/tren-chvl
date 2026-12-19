@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:0f2a4a,70:123a6d,100:3b1d5a&height=190&section=header&text=Marc&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Interoperability%20%26%20RPA%20%C2%B7%20Cybersecurity%20%26%20Systems&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Marc — Interoperability & RPA, Cybersecurity & Systems" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123a6d,100:3b1d5a&height=190&section=header&text=Welcome%20to%20my%20GitHub&fontSize=44&fontColor=ffffff&animation=fadeIn" width="100%" alt="Welcome to my GitHub" />
 <br />
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=620&lines=Student+at+42+Le+Havre;Work-study+in+Interoperability+%26+RPA;Low-level+programming+%C2%B7+Cybersecurity" alt="Student at 42 Le Havre — Work-study in Interoperability and RPA — Low-level programming and Cybersecurity" />
 <br />
@@ -84,5 +84,5 @@ K3s/K3d clusters with Vagrant, Ingress routing and automated deployments through
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=tren-chvl&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=10" height="160" alt="GitHub streak" />
 <br />
-
+<sub><i>Building, breaking, and understanding systems — one project at a time.</i></sub>
 </div>
