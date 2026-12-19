@@ -3,7 +3,7 @@
 <br />
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=620&lines=Student+at+42+Le+Havre;Work-study+in+Interoperability+%26+RPA;Low-level+programming+%C2%B7+Cybersecurity" alt="Student at 42 Le Havre — Work-study in Interoperability and RPA — Low-level programming and Cybersecurity" />
 <br />
-<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,solidity,linux,git,vscode&theme=dark" alt="C, C++, Python, Java, JavaScript, Solidity, Linux, Git, VS Code" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,solidity,linux,docker,kubernetes,git,vscode&theme=dark" alt="C, C++, Python, Java, JavaScript, Solidity, Linux, Docker, Kubernetes, Git, VS Code" />
 </div>
 <br />
 
@@ -83,5 +83,9 @@ K3s/K3d clusters with Vagrant, Ingress routing and automated deployments through
 <br />
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=tren-chvl&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=10" height="160" alt="GitHub streak" />
+<br />
+<a href="https://www.linkedin.com/in/marc-chevalier974/">
+  <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 <br />
 </div>
