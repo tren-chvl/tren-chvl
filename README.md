@@ -7,9 +7,8 @@
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Sql_data_base_with_logo.svg/250px-Sql_data_base_with_logo.svg.png" height="48" alt="SQL" />
 </div>
 <br />
-
 <br />
-Featured Projects
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123a6d,100:3b1d5a&height=80&section=header&text=01%20//%20FEATURED%20PROJECTS&fontSize=26&fontColor=ffffff&fontAlign=15&animation=fadeIn" width="100%" alt="01 // Featured Projects" />
 <br />
 <table>
 <tr>
@@ -80,7 +79,6 @@ K3s/K3d clusters with Vagrant, Ingress routing and automated deployments through
 </tr>
 </table>
 <br />
-
 <br />
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=tren-chvl&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=10" height="160" alt="GitHub streak" />
@@ -89,4 +87,25 @@ K3s/K3d clusters with Vagrant, Ingress routing and automated deployments through
   <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <br />
+<br />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123a6d,100:3b1d5a&height=80&section=header&text=02%20//%20GITHUB%20ACTIVITY&fontSize=26&fontColor=ffffff&fontAlign=15&animation=fadeIn" width="100%" alt="02 // Github Activity" />
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=tren-chvl&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=00E5FF&text_color=ffffff" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tren-chvl&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=ffffff" height="165" alt="Top languages" />
+<br />
+<img src="https://streak-stats.demolab.com?user=tren-chvl&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=10&background=050816" height="160" alt="GitHub streak" />
+</div>
+<br />
+<br />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123a6d,100:3b1d5a&height=80&section=header&text=03%20//%20CONTACT&fontSize=26&fontColor=ffffff&fontAlign=15&animation=fadeIn" width="100%" alt="03 // Contact" />
+<div align="center">
+<a href="https://www.linkedin.com/in/marc-chevalier974/">
+  <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/tren-chvl">
+  <img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
+</a>
+</div>
+<br />
+<sub><i>Building, breaking, and understanding systems — one project at a time.</i></sub>
 </div>
