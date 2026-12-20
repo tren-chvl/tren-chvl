@@ -3,7 +3,8 @@
 <br />
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=620&lines=Student+at+42+Le+Havre;Work-study+in+Interoperability+%26+RPA;Low-level+programming+%C2%B7+Cybersecurity" alt="Student at 42 Le Havre — Work-study in Interoperability and RPA — Low-level programming and Cybersecurity" />
 <br />
-<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,solidity,linux,docker,kubernetes,git,vscode&theme=dark" alt="C, C++, Python, Java, JavaScript, Solidity, Linux, Docker, Kubernetes, Git, VS Code" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,solidity,linux,docker,kubernetes,git&theme=dark" alt="C, C++, Python, Java, JavaScript, Solidity, Linux, Docker, Kubernetes, Git" />
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Sql_data_base_with_logo.svg/250px-Sql_data_base_with_logo.svg.png" height="48" alt="SQL" />
 </div>
 <br />
 
