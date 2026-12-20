@@ -80,14 +80,6 @@ K3s/K3d clusters with Vagrant, Ingress routing and automated deployments through
 </table>
 <br />
 <br />
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=tren-chvl&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=10" height="160" alt="GitHub streak" />
-<br />
-<a href="https://www.linkedin.com/in/marc-chevalier974/">
-  <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<br />
-<br />
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123a6d,100:3b1d5a&height=80&section=header&text=02%20//%20GITHUB%20ACTIVITY&fontSize=26&fontColor=ffffff&fontAlign=15&animation=fadeIn" width="100%" alt="02 // Github Activity" />
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=tren-chvl&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=00E5FF&text_color=ffffff" height="165" alt="GitHub stats" />
@@ -107,5 +99,5 @@ K3s/K3d clusters with Vagrant, Ingress routing and automated deployments through
 </a>
 </div>
 <br />
-<sub><i>Building, breaking, and understanding systems — one project at a time.</i></sub>
+<div align="center">
 </div>
