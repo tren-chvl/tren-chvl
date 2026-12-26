@@ -39,7 +39,7 @@ LANG_COLORS = {
     "Rust": "#fdba74",
 }
 FALLBACK_COLORS = ["#22d3ee", "#a78bfa", "#34d399", "#f472b6", "#facc15", "#fb923c", "#38bdf8", "#e879f9"]
-LEVEL_COLORS = ["#12233d", "#0e4d64", "#0e7490", "#06b6d4", "#a5f3fc"]
+LEVEL_COLORS = ["#161b22", "#0e4d64", "#0e7490", "#06b6d4", "#a5f3fc"]
 
 
 def fetch(url, accept="application/vnd.github+json"):
@@ -137,9 +137,9 @@ def build_svg(stats, languages, contributions):
     parts.append(
         """<defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#050816"/>
-    <stop offset="0.55" stop-color="#0a1830"/>
-    <stop offset="1" stop-color="#1b1040"/>
+    <stop offset="0" stop-color="#0d1117"/>
+    <stop offset="0.55" stop-color="#0d1117"/>
+    <stop offset="1" stop-color="#11141f"/>
   </linearGradient>
   <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#22d3ee"/>
@@ -148,7 +148,7 @@ def build_svg(stats, languages, contributions):
   <clipPath id="langbar"><rect x="40" y="238" width="920" height="14" rx="7"/></clipPath>
 </defs>"""
     )
-    parts.append(f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="14" fill="url(#bg)" stroke="#164e63" stroke-width="2"/>')
+    parts.append(f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="14" fill="url(#bg)" stroke="#0e3a4a" stroke-width="2"/>')
     parts.append('<rect x="1" y="1" width="6" height="538" rx="3" fill="url(#accent)"/>')
 
     mono = "ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace"
@@ -158,7 +158,7 @@ def build_svg(stats, languages, contributions):
     parts.append(f'<circle cx="48" cy="42" r="5" fill="#34d399"/>')
     parts.append(f'<text x="64" y="48" font-family="{mono}" font-size="17" font-weight="700" letter-spacing="2" fill="#67e8f9">02 // GITHUB STATS</text>')
     parts.append(f'<text x="960" y="48" text-anchor="end" font-family="{mono}" font-size="14" letter-spacing="2" fill="#7dd3fc">LIVE://GITHUB</text>')
-    parts.append('<line x1="40" y1="66" x2="960" y2="66" stroke="#164e63" stroke-width="1"/>')
+    parts.append('<line x1="40" y1="66" x2="960" y2="66" stroke="#0e3a4a" stroke-width="1"/>')
 
     # Stat boxes
     boxes = [
@@ -170,7 +170,7 @@ def build_svg(stats, languages, contributions):
     box_w, gap, y0 = 218, 16, 86
     for i, (value, label) in enumerate(boxes):
         x = 40 + i * (box_w + gap)
-        parts.append(f'<rect x="{x}" y="{y0}" width="{box_w}" height="86" rx="10" fill="#0b1e3a" fill-opacity="0.72" stroke="#155e75"/>')
+        parts.append(f'<rect x="{x}" y="{y0}" width="{box_w}" height="86" rx="10" fill="#0d1117" fill-opacity="0.72" stroke="#0f4258"/>')
         parts.append(f'<text x="{x+20}" y="{y0+42}" font-family="{sans}" font-size="34" font-weight="800" fill="#f0f9ff">{value}</text>')
         parts.append(f'<text x="{x+20}" y="{y0+66}" font-family="{mono}" font-size="12" letter-spacing="2" fill="#7dd3fc">{label}</text>')
 
@@ -182,7 +182,7 @@ def build_svg(stats, languages, contributions):
         if w > 0.5:
             parts.append(f'<rect x="{x:.1f}" y="238" width="{w:.1f}" height="14" fill="{color(name, i)}" clip-path="url(#langbar)"/>')
         x += w
-    parts.append('<rect x="40" y="238" width="920" height="14" rx="7" fill="none" stroke="#155e75"/>')
+    parts.append('<rect x="40" y="238" width="920" height="14" rx="7" fill="none" stroke="#0f4258"/>')
 
     legend_x = 40
     for i, (name, size) in enumerate(segments):
@@ -217,7 +217,7 @@ def build_svg(stats, languages, contributions):
         parts.append(f'<text x="500" y="410" text-anchor="middle" font-family="{mono}" font-size="14" fill="#7dd3fc">CONTRIBUTION DATA UNAVAILABLE</text>')
 
     # Footer
-    parts.append('<line x1="40" y1="484" x2="960" y2="484" stroke="#164e63" stroke-width="1"/>')
+    parts.append('<line x1="40" y1="484" x2="960" y2="484" stroke="#0e3a4a" stroke-width="1"/>')
     parts.append(f'<text x="960" y="510" text-anchor="end" font-family="{mono}" font-size="12" letter-spacing="2" fill="#34d399">SELF-HOSTED DATA // NO THIRD-PARTY CARD SERVICE</text>')
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
