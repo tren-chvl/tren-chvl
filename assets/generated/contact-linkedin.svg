@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="170" viewBox="0 0 330 170">
+<rect x="1" y="1" width="328" height="168" rx="10" fill="#0d1117" stroke="#0f4258" stroke-width="2"/>
+<rect x="1" y="1" width="5" height="168" fill="#38bdf8"/>
+<text x="22" y="36" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#38bdf8">CHANNEL 02</text>
+<circle cx="302" cy="30" r="5" fill="#38bdf8"/>
+<line x1="16" y1="52" x2="314" y2="52" stroke="#0f4258"/>
+<g transform="translate(62,108)"><rect x="-26" y="-26" width="52" height="52" rx="8" fill="#38bdf8"/><text x="0" y="14" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="800" fill="#0d1117">in</text></g>
+<text x="112" y="102" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" font-weight="700" letter-spacing="3" fill="#38bdf8">LINKEDIN</text>
+<text x="112" y="128" font-family="Arial,sans-serif" font-size="14" fill="#e0f2fe">Marc Chevalier</text>
+<text x="292" y="150" font-family="Arial,sans-serif" font-size="20" fill="#38bdf8">&#8594;</text>
+</svg>

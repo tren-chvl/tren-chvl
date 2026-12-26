@@ -88,15 +88,9 @@ K3s/K3d clusters with Vagrant, Ingress routing and automated deployments through
 <br />
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123a6d,100:3b1d5a&height=80&section=header&text=03%20//%20CONTACT&fontSize=26&fontColor=ffffff&fontAlign=15&animation=fadeIn" width="100%" alt="03 // Contact" />
 <div align="center">
-<a href="https://tren-chvl.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-3b1d5a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/marc-chevalier974/">
-  <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/tren-chvl">
-  <img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
-</a>
+<a href="https://tren-chvl.github.io/"><img src="./assets/generated/contact-portfolio.svg" alt="Portfolio — tren-chvl.github.io" width="32%"/></a>
+<a href="https://www.linkedin.com/in/marc-chevalier974/"><img src="./assets/generated/contact-linkedin.svg" alt="LinkedIn — Marc Chevalier" width="32%"/></a>
+<a href="https://github.com/tren-chvl"><img src="./assets/generated/contact-github.svg" alt="GitHub — tren-chvl" width="32%"/></a>
 </div>
 <br />
 <div align="center">
