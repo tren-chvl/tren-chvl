@@ -1,0 +1,37 @@
+name: Update GitHub stats card
+
+on:
+  schedule:
+    # Tous les jours à 05:17 UTC (06:17 à Paris en hiver, 07:17 en été)
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate the stats card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 assets/build.py
+
+      - name: Commit if the card changed
+        run: |
+          if git diff --quiet -- assets/generated/github-stats.svg; then
+            echo "Carte inchangée, rien à committer."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/github-stats.svg
+          git commit -m "chore: update GitHub stats card"
+          git push
