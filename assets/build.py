@@ -8,6 +8,7 @@ Output is written next to this script: assets/generated/github-stats.svg
 """
 import html
 import json
+import os
 import re
 import sys
 import urllib.error
@@ -43,14 +44,15 @@ LEVEL_COLORS = ["#161b22", "#0e4d64", "#0e7490", "#06b6d4", "#a5f3fc"]
 
 
 def fetch(url, accept="application/vnd.github+json"):
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": f"{USER}-github-stats-card",
-            "Accept": accept,
-            "X-GitHub-Api-Version": "2022-11-28",
-        },
-    )
+    headers = {
+        "User-Agent": f"{USER}-github-stats-card",
+        "Accept": accept,
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    token = os.environ.get("GITHUB_TOKEN")
+    if token and url.startswith(API):
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as resp:
         return resp.read().decode("utf-8", "replace")
 
